@@ -1,0 +1,1 @@
+Iterate: 99, balance: 12500
